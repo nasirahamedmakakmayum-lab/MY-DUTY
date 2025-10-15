@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyFinance | Personal Financial Manager</title>
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #2d3436;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #00cec9;
+}
+
+/* Summary Section */
+.summary {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 30px 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.amount {
+  font-size: 1.8em;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.balance .amount {
+  color: #0984e3;
+}
+.income .amount {
+  color: #00b894;
+}
+.expense .amount {
+  color: #d63031;
+}
+
+/* Transaction Form */
+.transaction-form {
+  background: white;
+  width: 80%;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.transaction-form h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+input, select, button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+button {
+  background-color: #0984e3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #74b9ff;
+}
+
+/* Transaction Table */
+.transactions {
+  width: 90%;
+  margin: 30px auto;
+}
+
+.transactions h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+thead {
+  background-color: #2d3436;
+  color: white;
+}
+
+.income {
+  color: #00b894;
+}
+
+.expense {
+  color: #d63031;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #2d3436;
+  color: white;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+</style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>MyFinance</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Transactions</a></li>
+        <li><a href="#">Reports</a></li>
+        <li><a href="#">Settings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Balance Summary -->
+  <section class="summary">
+    <div class="card balance">
+      <h2>Total Balance</h2>
+      <p class="amount">$4,520.00</p>
+    </div>
+    <div class="card income">
+      <h2>Income</h2>
+      <p class="amount">$6,000.00</p>
+    </div>
+    <div class="card expense">
+      <h2>Expenses</h2>
+      <p class="amount">$1,480.00</p>
+    </div>
+  </section>
+
+  <!-- Add Transaction Form -->
+  <section class="transaction-form">
+    <h2>Add Transaction</h2>
+    <form>
+      <input type="text" placeholder="Description" required>
+      <input type="number" placeholder="Amount" required>
+      <select>
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button type="submit">Add</button>
+    </form>
+  </section>
+
+  <!-- Transaction History -->
+  <section class="transactions">
+    <h2>Transaction History</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Description</th>
+          <th>Type</th>
+          <th>Amount</th>
+
+          </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2025-10-10</td>
+          <td>Freelance Project</td>
+          <td class="income">Income</td>
+          <td class="income">+$500.00</td>
+        </tr>
+        <tr>
+          <td>2025-10-09</td>
+          <td>Grocery Shopping</td>
+          <td class="expense">Expense</td>
+          <td class="expense">-$60.00</td>
+        </tr>
+        <tr>
+          <td>2025-10-08</td>
+          <td>Electricity Bill</td>
+          <td class="expense">Expense</td>
+          <td class="expense">-$120.00</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MyFinance. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExpenseTracker | Dashboard</title>
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1f2937;
+  padding: 15px 40px;
+  color: white;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #00bcd4;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00bcd4;
+}
+
+.profile-icon img {
+  width: 40px;
+  border-radius: 50%;
+}
+
+/* Profile & Summary */
+.profile-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.profile-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  width: 250px;
+}
+
+.profile-card img {
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.summary-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  flex: 1;
+}
+
+.card {
+  background-color: #00bcd4;
+  color: white;
+  padding: 25px 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 200px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.card p {
+  font-size: 1.5em;
+  font-weight: 700;
+}
+
+/* Transactions Table */
+.transactions {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.transactions h2 {
+  margin-bottom: 25px;
+}
+
+table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #00bcd4;
+  color: white;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+.income {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.expense {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  background-color: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Expense<span>Tracker</span></div>
+    <nav>
+      <ul>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Transactions</a></li>
+        <li><a href="#">Reports</a></li>
+        <li><a href="#">Settings</a></li>
+      </ul>
+    </nav>
+    <div class="profile-icon">
+      <img src="https://via.placeholder.com/40" alt="User">
+    </div>
+  </header>
+
+  <!-- Profile & Summary Section -->
+  <section class="profile-summary">
+    <div class="profile-card">
+      <img src="https://via.placeholder.com/100" alt="User">
+      <h2>John Doe</h2>
+      <p>Email: john.doe@example.com</p>
+      <p>Member since: 2023</p>
+    </div>
+    <div class="summary-cards">
+      <div class="card">
+        <h3>Total Income</h3>
+        <p>$5,200</p>
+      </div>
+      <div class="card">
+        <h3>Total Expenses</h3>
+        <p>$3,450</p>
+      </div>
+      <div class="card">
+        <h3>Balance</h3>
+        <p>$1,750</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Transactions -->
+  <section class="transactions">
+    <h2>Recent Transactions</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Category</th>
+          <th>Description</th>
+          <th>Amount</th>
+          <th>Type</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>12-Oct-2025</td>
+          <td>Food</td>
+          <td>Lunch at Cafe</td>
+          <td>$15</td>
+
+          <td class="expense">Expense</td>
+        </tr>
+        <tr>
+          <td>11-Oct-2025</td>
+          <td>Salary</td>
+          <td>Monthly Income</td>
+          <td>$2,500</td>
+          <td class="income">Income</td>
+        </tr>
+        <tr>
+          <td>10-Oct-2025</td>
+          <td>Transport</td>
+          <td>Bus Pass</td>
+          <td>$50</td>
+          <td class="expense">Expense</td>
+        </tr>
+        <tr>
+          <td>09-Oct-2025</td>
+          <td>Investment</td>
+          <td>Stocks Dividend</td>
+          <td>$200</td>
+          <td class="income">Income</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ExpenseTracker. All rights reserved.</p>
+  </footer>
+</body>
+</html>

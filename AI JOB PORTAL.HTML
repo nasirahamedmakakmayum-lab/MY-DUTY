@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Job Portal | Smart Career Match</title>
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #1f2937;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #00bcd4;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00bcd4;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #1f2937, #374151);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1em;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.btn {
+  background-color: #00bcd4;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0097a7;
+}
+
+/* Resume Upload Section */
+.resume-section {
+  text-align: center;
+  padding: 50px 20px;
+  background: white;
+  margin: 30px auto;
+  width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.upload-form {
+  margin: 20px 0;
+}
+
+.upload-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.upload-form button {
+  background-color: #00bcd4;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.upload-form button:hover {
+  background-color: #0097a7;
+}
+
+/* AI Result */
+.ai-result {
+  margin-top: 20px;
+  background-color: #f1f8f9;
+  padding: 15px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.match-score {
+  color: #00bcd4;
+  font-weight: bold;
+}
+
+/* Job Listings */
+.jobs {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.jobs h2 {
+  margin-bottom: 20px;
+}
+
+.job-card {
+  background: white;
+  padding: 20px;
+  width: 80%;
+  margin: 15px auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.job-card:hover {
+  transform: scale(1.02);
+}
+
+.job-card h3 {
+  color: #1f2937;
+}
+
+.job-card p {
+  margin: 8px 0;
+}
+
+.job-card button {
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.job-card button:hover {
+  background-color: #0097a7;
+}
+
+/* Footer */
+footer {
+  background-color: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">AI<span>Hire</span></div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Jobs</a></li>
+        <li><a href="#">Upload Resume</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Find Your Dream Job with AI Precision</h1>
+      <p>Our AI scans your resume and matches you with the best job opportunities instantly.</p>
+      <a href="#" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Resume Upload Section -->
+  <section class="resume-section">
+    <h2>AI Resume Screening</h2>
+    <p>Upload your resume and let our AI analyze your skills to find perfect matches.</p>
+    <form class="upload-form">
+      <input type="file" accept=".pdf,.doc,.docx">
+      <button type="submit">Upload & Analyze</button>
+    </form>
+    <div class="ai-result">
+      <h3>AI Match Result</h3>
+      <p>Your profile matches <span class="match-score">87%</span> of our top job listings!</p>
+    </div>
+  </section>
+  <!-- Job Listings -->
+  <section class="jobs">
+    <h2>Recommended Jobs</h2>
+    <div class="job-card">
+      <h3>Frontend Developer</h3>
+      <p>Company: TechNova Solutions</p>
+      <p>Location: Remote</p>
+      <p>Skills: HTML, CSS, React</p>
+      <button>Apply Now</button>
+    </div>
+
+    <div class="job-card">
+      <h3>Data Analyst</h3>
+      <p>Company: InsightWorks</p>
+      <p>Location: Bengaluru</p>
+      <p>Skills: Python, SQL, Excel</p>
+      <button>Apply Now</button>
+    </div>
+
+    <div class="job-card">
+      <h3>AI Engineer</h3>
+      <p>Company: NeuralCore Labs</p>
+      <p>Location: Hyderabad</p>
+      <p>Skills: Machine Learning, TensorFlow, NLP</p>
+      <button>Apply Now</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 AIHire. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

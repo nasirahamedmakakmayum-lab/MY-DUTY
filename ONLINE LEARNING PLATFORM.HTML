@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learnify | Online Learning Platform</title>
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1f2937;
+  padding: 15px 40px;
+  color: white;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #00bcd4;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00bcd4;
+}
+
+.buttons a {
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.login {
+  color: white;
+  border: 1px solid #00bcd4;
+}
+
+.signup {
+  background-color: #00bcd4;
+  color: white;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.signup:hover {
+  background-color: #0097a7;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #1f2937, #374151);
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: #00bcd4;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0097a7;
+}
+
+/* Courses Section */
+.courses {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.courses h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+}
+
+.course-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.course-card {
+  background: white;
+  width: 300px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.course-card:hover {
+  transform: scale(1.05);
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.course-card h3 {
+  margin: 10px 0;
+}
+
+.course-card p {
+  font-size: 0.95em;
+  margin-bottom: 10px;
+}
+
+.course-card button {
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.course-card button:hover {
+  background-color: #0097a7;
+}
+
+/* About Section */
+.about {
+  background-color: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.about-content div {
+  width: 250px;
+  background-color: #f1f8f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+footer {
+  background-color: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Learn<span>ify</span></div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Instructors</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="buttons">
+      <a href="#" class="login">Login</a>
+      <a href="#" class="signup">Join Free</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Learn Anytime, Anywhere</h1>
+      <p>Join thousands of learners and gain new skills with our expert-led online courses.</p>
+      <a href="#" class="btn">Start Learning</a>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section class="courses">
+    <h2>Popular Courses</h2>
+    <div class="course-container">
+      <div class="course-card">
+        <img src="https://via.placeholder.com/300x180" alt="Web Development">
+        <h3>Web Development Bootcamp</h3>
+        <p>Learn HTML, CSS, JavaScript, and React from scratch.</p>
+        <button>Enroll Now</button>
+      </div>
+      <div class="course-card">
+        <img src="https://via.placeholder.com/300x180" alt="AI & ML">
+        <h3>Artificial Intelligence Basics</h3>
+        <p>Master AI concepts and build intelligent systems easily.</p>
+        <button>Enroll Now</button>
+      </div>
+
+      <div class="course-card">
+        <img src="https://via.placeholder.com/300x180" alt="Data Science">
+        <h3>Data Science with Python</h3>
+        <p>Analyze data, create models, and explore data visualization.</p>
+        <button>Enroll Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>Why Choose Learnify?</h2>
+    <div class="about-content">
+      <div>
+        <h3>📚 Expert Instructors</h3>
+        <p>Learn from professionals who are leaders in their fields.</p>
+      </div>
+      <div>
+        <h3>🌍 Global Access</h3>
+        <p>Study anywhere, anytime with flexible online learning options.</p>
+      </div>
+      <div>
+        <h3>🎯 Career-Focused</h3>
+        <p>Gain practical skills that prepare you for real-world success.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Learnify. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
